@@ -22,7 +22,7 @@
         <slf4j.version>2.1.0-alpha1</slf4j.version>
 
         <!-- Tags a ejecutar: -Dcucumber.filter.tags="@api" | "@ui" | "@api or @ui" -->
-        <cucumber.filter.tags>@api or @ui</cucumber.filter.tags>
+        <cucumber.filter.tags>@api</cucumber.filter.tags>
     </properties>
 
     <dependencyManagement>

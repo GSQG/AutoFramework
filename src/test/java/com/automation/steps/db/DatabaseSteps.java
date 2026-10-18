@@ -6,10 +6,6 @@ import io.cucumber.java.es.Y;
 import org.junit.jupiter.api.Assertions;
 import utils.DbUtils;
 
-/**
- * Steps de BD compartidos: se pueden usar desde escenarios @api y @ui.
- * Usan DbUtils (config-driven: db.url.<tipo>, db.user.<tipo>, db.pass.<tipo>).
- */
 public class DatabaseSteps {
 
     @Dado("que conecto a la base de datos {string}")

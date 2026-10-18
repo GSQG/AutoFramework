@@ -4,11 +4,6 @@ import io.cucumber.java.BeforeAll;
 import utils.TokenManager;
 import utils.XrayUploader;
 
-/**
- * Antes había DOS shutdown hooks (uno por framework) subiendo a Xray dos veces.
- * Ahora hay uno solo, registrado una vez al iniciar la ejecución (@BeforeAll).
- * El shutdown hook corre cuando el JSON del reporte ya se escribió.
- */
 public class GlobalHooks {
 
     @BeforeAll

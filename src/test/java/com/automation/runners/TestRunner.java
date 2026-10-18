@@ -7,11 +7,6 @@ import org.junit.platform.suite.api.Suite;
 
 import static io.cucumber.junit.platform.engine.Constants.GLUE_PROPERTY_NAME;
 
-/**
- * UN solo runner para API + UI.
- * El glue es el paquete raíz "com.automation": Cucumber escanea steps/api, steps/ui,
- * steps/db y hooks. Los plugins y los tags viven en junit-platform.properties / pom.
- */
 @Suite
 @IncludeEngines("cucumber")
 @SelectClasspathResource("features")

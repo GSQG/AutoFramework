@@ -13,7 +13,7 @@ public class DbUtils {
             String pass = ConfigReader.get("db.pass." + dbType);
 
             connection = DriverManager.getConnection(url, user, pass);
-            System.out.println("✅ Conexión establecida con " + dbType);
+            System.out.println("Conexión establecida con " + dbType);
         } catch (SQLException e) {
             throw new RuntimeException("Error conectando a BD: " + e.getMessage());
         }

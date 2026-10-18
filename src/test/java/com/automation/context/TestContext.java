@@ -3,11 +3,6 @@ package com.automation.context;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * Estado compartido DENTRO de un escenario (PicoContainer crea una instancia nueva por
- * escenario y la inyecta por constructor en cada clase de steps/hooks que la pida).
- * Sirve para pasar datos de un step API a un step UI: guardar("token", ...) / obtener("token").
- */
 public class TestContext {
 
     private final Map<String, Object> datos = new HashMap<>();

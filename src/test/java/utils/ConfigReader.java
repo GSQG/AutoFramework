@@ -4,11 +4,6 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.Properties;
 
-/**
- * Una sola ConfigReader (antes había una por framework).
- * Prioridad: variable de entorno (db.url.mysql -> DB_URL_MYSQL) > config.properties.
- * Si no existe config.properties no revienta: usa solo variables de entorno (útil en CI).
- */
 public class ConfigReader {
 
     private static final Properties properties = new Properties();

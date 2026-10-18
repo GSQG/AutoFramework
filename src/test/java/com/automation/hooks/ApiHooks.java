@@ -5,10 +5,6 @@ import io.cucumber.java.After;
 import io.cucumber.java.Before;
 import io.cucumber.java.Scenario;
 
-/**
- * Hooks SOLO para escenarios @api. Sin el tag, se ejecutarían también en los @ui
- * (y al revés), que era el conflicto principal al juntar los dos frameworks.
- */
 public class ApiHooks {
 
     @Before(value = "@api", order = 10)

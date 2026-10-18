@@ -5,11 +5,6 @@ import io.restassured.http.ContentType;
 
 import java.io.File;
 
-/**
- * Una sola XrayUploader. Lee la ruta del JSON desde config (xray.report.path), que debe
- * coincidir con el plugin json: de junit-platform.properties.
- * Si faltan credenciales o el reporte, se salta sin romper la ejecución.
- */
 public class XrayUploader {
 
     public static void uploadReport() {
@@ -30,7 +25,6 @@ public class XrayUploader {
 
         try {
             System.out.println("Autenticando en Xray...");
-            // Xray devuelve el token como string JSON entre comillas
             String token = RestAssured.given()
                     .contentType(ContentType.JSON)
                     .body("{ \"client_id\": \"" + clientId + "\", \"client_secret\": \"" + clientSecret + "\" }")

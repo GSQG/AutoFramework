@@ -6,10 +6,6 @@ import io.cucumber.java.AfterStep;
 import io.cucumber.java.Before;
 import io.cucumber.java.Scenario;
 
-/**
- * Hooks SOLO para escenarios @ui: abre/cierra Chrome y toma screenshots.
- * Con el tag, los escenarios @api nunca abren un navegador.
- */
 public class UiHooks {
 
     @Before(value = "@ui", order = 10)
