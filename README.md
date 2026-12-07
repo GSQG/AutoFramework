@@ -2,6 +2,8 @@
 
 RestAssured + Selenium + Cucumber (JUnit Platform) + Allure + Xray en un solo proyecto.
 
+Las credenciales de sauce demo y json placeholder son publicas y de prueba, no se toma datos personales ni privados
+
 ## Cómo corre
 
 ```bash
